@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-box">
+        <h2>Live Money Converter</h2>
+        <p class="subtitle">Live Exchange Rates</p>
+
+        <div class="input-area">
+            <input type="number" id="amount" value="1" min="1">
+            <select id="fromCurrency">
+                <option value="USD">USD - US Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="PHP">PHP - Philippine Peso</option>
+            </select>
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="input-area">
+            <input type="text" id="result" readonly placeholder="Calculated...">
+            <select id="toCurrency">
+                <option value="PHP" selected>PHP - Philippine Peso</option>
+                <option value="USD">USD - US Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+            </select>
+        </div>
+
+        <button id="convertBtn">Refresh Rates</button>
+        <p class="footer-note">Updates automatically as you type</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
